@@ -1,0 +1,22 @@
+# Variables de entorno 
+
+# Entornos virtuales
+mi_env/
+env/
+venv/
+
+# Archivos compilados de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos de caché y logs de Django
+*.log
+celerybeat-schedule
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Archivos ocultos del sistema operativo 
+Thumbs.db
+.DS_Store
